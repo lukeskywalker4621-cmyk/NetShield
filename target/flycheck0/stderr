@@ -1,0 +1,10 @@
+warning: unused dependency `netshield-filter`
+ --> crates\netshield-dns\Cargo.toml:9:1
+  |
+9 | netshield-filter.workspace = true
+  | ^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `netshield-filter`
+warning: `netshield-dns` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.08s

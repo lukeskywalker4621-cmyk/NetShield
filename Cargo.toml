@@ -1,0 +1,24 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/netshield-core",
+    "crates/netshield-dns",
+    "crates/netshield-filter",
+    "crates/netshield-storage",
+    "crates/netshield-platform",
+    "crates/netshield-network",
+    "crates/netshield-ai",
+    "crates/netshield-service",
+    "apps/netshield-desktop",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/YOUR_USERNAME/NetShield"
+
+[workspace.dependencies]
+netshield-core = { path = "crates/netshield-core" }
+netshield-filter = { path = "crates/netshield-filter" }
+hickory-proto = "0.26.4"
