@@ -1,0 +1,11 @@
+   Compiling zerovec-derive v0.11.7
+   Compiling displaydoc v0.2.7
+   Compiling thiserror-impl v2.0.21
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+error: could not compile `yoke-derive` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `zerofrom-derive` (lib) due to 1 previous error
+error: could not compile `displaydoc` (lib) due to 1 previous error
+error: could not compile `zerovec-derive` (lib) due to 1 previous error
+error: could not compile `thiserror-impl` (lib) due to 1 previous error
