@@ -1,0 +1,11 @@
+[package]
+name = "netshield-dns"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+netshield-core.workspace = true
+netshield-filter.workspace = true
+hickory-proto.workspace = true
+critical-section = { version = "1.2", features = ["std"] }

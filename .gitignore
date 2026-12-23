@@ -1,0 +1,47 @@
+# Rust build artifacts
+/target/
+**/target/
+
+# Rust backup files
+**/*.rs.bk
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+.DS_Store?
+
+# Test and coverage output
+coverage/
+*.profraw
+*.profdata
+
+# Local databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/
